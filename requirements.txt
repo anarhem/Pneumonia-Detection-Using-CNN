@@ -1,0 +1,5 @@
+# GPU on Linux / WSL2: tensorflow[and-cuda].  CPU only, or Apple Silicon: replace it with plain "tensorflow".
+tensorflow[and-cuda]>=2.16
+scikit-learn>=1.3
+numpy
+matplotlib
